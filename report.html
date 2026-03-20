@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWOT Analysis Report</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Loading State -->
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Generating your SWOT report...</p>
+        </div>
+
+        <!-- Error State -->
+        <div id="error" class="error-message hidden">
+            <p id="error-text"></p>
+            <button id="retry-btn">Try Again</button>
+            <button id="edit-btn-error">Edit SWOT Inputs</button>
+        </div>
+
+        <!-- Report Display -->
+        <div id="report-display" class="hidden">
+            <div class="report-header">
+                <h1>Your SWOT Analysis Report</h1>
+                <div class="report-actions">
+                    <button id="regenerate-btn" class="action-btn">Regenerate Report</button>
+                    <button id="edit-btn" class="action-btn">Edit SWOT Inputs</button>
+                </div>
+            </div>
+
+            <!-- Problem Summary -->
+            <div class="report-card">
+                <h2>Problem Summary</h2>
+                <p id="problem-summary"></p>
+            </div>
+
+            <!-- SWOT Snapshot -->
+            <div class="report-card">
+                <h2>SWOT Snapshot</h2>
+                <p id="swot-snapshot"></p>
+            </div>
+
+            <!-- Key Insights -->
+            <div class="report-card">
+                <h2>Key Insights</h2>
+                <ul id="key-insights"></ul>
+            </div>
+
+            <!-- Action Plan -->
+            <div class="report-card">
+                <h2>Action Plan</h2>
+                
+                <h3>Immediate Actions</h3>
+                <div id="immediate-actions" class="action-list"></div>
+
+                <h3>Short-Term Actions</h3>
+                <div id="short-term-actions" class="action-list"></div>
+
+                <h3>Long-Term Actions</h3>
+                <div id="long-term-actions" class="action-list"></div>
+            </div>
+
+            <!-- Priority Recommendation -->
+            <div class="report-card priority-card">
+                <h2>Your Top Priority</h2>
+                <h3 id="priority-title"></h3>
+                <p id="priority-description"></p>
+            </div>
+
+            <!-- Risks to Watch -->
+            <div class="report-card">
+                <h2>Risks to Watch</h2>
+                <ul id="risks-list"></ul>
+            </div>
+
+            <!-- Closing Note -->
+            <div class="report-card closing-card">
+                <p id="closing-note"></p>
+            </div>
+
+            <!-- Bottom Actions -->
+            <div class="report-footer">
+                <button id="edit-btn-footer" class="action-btn">Edit SWOT Inputs</button>
+                <button id="regenerate-btn-footer" class="action-btn">Regenerate Report</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/report-script.js"></script>
+</body>
+</html>

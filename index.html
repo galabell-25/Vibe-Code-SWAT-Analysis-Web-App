@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWOT Analysis Educational Section</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div id="progress">
+            <div class="step active" data-step="1"></div>
+            <div class="step" data-step="2"></div>
+            <div class="step" data-step="3"></div>
+            <div class="step" data-step="4"></div>
+            <div class="step" data-step="5"></div>
+        </div>
+
+        <!-- Screen 1 -->
+        <div id="screen1" class="screen active">
+            <h1>What is SWOT Analysis?</h1>
+            <p>SWOT analysis is a planning tool used to understand a situation by identifying four key factors:</p>
+            <ul>
+                <li>Strengths</li>
+                <li>Weaknesses</li>
+                <li>Opportunities</li>
+                <li>Threats</li>
+            </ul>
+            <div class="swot-matrix">
+                <div class="matrix-item">
+                    <h3>Strengths</h3>
+                    <p>things your organization does well</p>
+                </div>
+                <div class="matrix-item">
+                    <h3>Weaknesses</h3>
+                    <p>internal limitations or areas for improvement</p>
+                </div>
+                <div class="matrix-item">
+                    <h3>Opportunities</h3>
+                    <p>external chances to grow or improve</p>
+                </div>
+                <div class="matrix-item">
+                    <h3>Threats</h3>
+                    <p>external risks or challenges</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Screen 2 -->
+        <div id="screen2" class="screen">
+            <h1>Internal vs External Factors</h1>
+            <p>SWOT separates factors into <strong>internal</strong> and <strong>external</strong> influences.</p>
+            <div class="factors">
+                <div class="factor-group">
+                    <h2>Internal Factors</h2>
+                    <p>Things inside the organization:</p>
+                    <ul>
+                        <li>Strengths</li>
+                        <li>Weaknesses</li>
+                    </ul>
+                </div>
+                <div class="factor-group">
+                    <h2>External Factors</h2>
+                    <p>Things outside the organization:</p>
+                    <ul>
+                        <li>Opportunities</li>
+                        <li>Threats</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Screen 3 -->
+        <div id="screen3" class="screen">
+            <h1>Understanding the Four Factors</h1>
+            <div class="cards">
+                <div class="card">
+                    <h3>Strengths</h3>
+                    <ul>
+                        <li>strong brand reputation</li>
+                        <li>skilled employees</li>
+                        <li>loyal customers</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Weaknesses</h3>
+                    <ul>
+                        <li>limited budget</li>
+                        <li>lack of expertise</li>
+                        <li>inefficient processes</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Opportunities</h3>
+                    <ul>
+                        <li>new technology</li>
+                        <li>expanding markets</li>
+                        <li>strategic partnerships</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Threats</h3>
+                    <ul>
+                        <li>strong competitors</li>
+                        <li>economic downturns</li>
+                        <li>regulatory changes</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Screen 4 -->
+        <div id="screen4" class="screen">
+            <h1>Example SWOT</h1>
+            <p><strong>Scenario:</strong> A local coffee shop is losing customers.</p>
+            <div class="example-swot">
+                <div class="swot-section">
+                    <h3>Strengths</h3>
+                    <ul>
+                        <li>great location</li>
+                        <li>loyal regular customers</li>
+                    </ul>
+                </div>
+                <div class="swot-section">
+                    <h3>Weaknesses</h3>
+                    <ul>
+                        <li>limited marketing budget</li>
+                        <li>small seating capacity</li>
+                    </ul>
+                </div>
+                <div class="swot-section">
+                    <h3>Opportunities</h3>
+                    <ul>
+                        <li>delivery apps</li>
+                        <li>social media promotion</li>
+                    </ul>
+                </div>
+                <div class="swot-section">
+                    <h3>Threats</h3>
+                    <ul>
+                        <li>new chain competitor opening nearby</li>
+                        <li>rising coffee bean prices</li>
+                    </ul>
+                </div>
+            </div>
+            <p>SWOT helps organizations understand their situation and plan next steps.</p>
+        </div>
+
+        <!-- Screen 5 -->
+        <div id="screen5" class="screen">
+            <h1>Transition to the Interactive Tool</h1>
+            <p>Now that you understand SWOT analysis, it's time to apply it to your own situation.</p>
+            <a href="swot-input.html" id="start-swot-link">Start My SWOT Analysis →</a>
+        </div>
+
+        <div class="navigation">
+            <button id="back-btn" disabled>Back</button>
+            <button id="next-btn">Next</button>
+        </div>
+    </div>
+    <script src="js/script.js"></script>

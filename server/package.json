@@ -1,0 +1,19 @@
+{
+  "name": "swot-analysis-server",
+  "version": "1.0.0",
+  "description": "SWOT Analysis Web App Backend",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": ["swot", "analysis", "gemini"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.0.3",
+    "cors": "^2.8.5",
+    "@google/generative-ai": "^0.3.0"
+  }
+}

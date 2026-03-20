@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWOT Analysis Input</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div id="progress">
+            <div class="step active" data-step="1"></div>
+            <div class="step" data-step="2"></div>
+            <div class="step" data-step="3"></div>
+            <div class="step" data-step="4"></div>
+            <div class="step" data-step="5"></div>
+        </div>
+
+        <!-- Step 1 -->
+        <div id="step1" class="screen active">
+            <h1>Describe the Problem</h1>
+            <p>Start by describing the main problem or challenge your organization is facing. The more clearly you define the problem, the more helpful your SWOT analysis will be.</p>
+            <div class="form-group">
+                <label for="problemTitle">Problem Title</label>
+                <input type="text" id="problemTitle" placeholder="e.g., Declining student engagement">
+            </div>
+            <div class="form-group">
+                <label for="problemDescription">Problem Description</label>
+                <textarea id="problemDescription" placeholder="Explain what is happening, who it affects, and why it matters. e.g., Our student organization has seen lower attendance at meetings and events this semester. Communication and scheduling may be part of the issue."></textarea>
+            </div>
+            <div class="form-group">
+                <label for="organizationType">Organization Type</label>
+                <select id="organizationType">
+                    <option value="">Select type</option>
+                    <option value="Business">Business</option>
+                    <option value="Nonprofit">Nonprofit</option>
+                    <option value="Student Organization">Student Organization</option>
+                    <option value="School Department">School Department</option>
+                    <option value="Startup">Startup</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="desiredOutcome">Desired Outcome (Optional)</label>
+                <input type="text" id="desiredOutcome" placeholder="e.g., Increase meeting attendance and improve communication with members.">
+            </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div id="step2" class="screen">
+            <h1>Identify Your Strengths</h1>
+            <p>Strengths are <strong>internal advantages</strong> your organization already has that could help solve the problem.</p>
+            <p>What advantages or resources could help you address this problem?</p>
+            <ul id="strengths-list" class="dynamic-list"></ul>
+            <button class="add-btn" data-type="strengths">Add Strength</button>
+        </div>
+
+        <!-- Step 3 -->
+        <div id="step3" class="screen">
+            <h1>Identify Your Weaknesses</h1>
+            <p>Weaknesses are <strong>internal limitations</strong> that may be contributing to the problem.</p>
+            <p>What internal issues may be making this problem worse?</p>
+            <ul id="weaknesses-list" class="dynamic-list"></ul>
+            <button class="add-btn" data-type="weaknesses">Add Weakness</button>
+        </div>
+
+        <!-- Step 4 -->
+        <div id="step4" class="screen">
+            <h1>Identify Your Opportunities</h1>
+            <p>Opportunities are <strong>external situations</strong> your organization could take advantage of to improve the situation.</p>
+            <p>What outside opportunities could help your organization improve?</p>
+            <ul id="opportunities-list" class="dynamic-list"></ul>
+            <button class="add-btn" data-type="opportunities">Add Opportunity</button>
+        </div>
+
+        <!-- Step 5 -->
+        <div id="step5" class="screen">
+            <h1>Identify Your Threats</h1>
+            <p>Threats are <strong>external risks or challenges</strong> that could make solving the problem more difficult.</p>
+            <p>What outside risks could make this problem worse?</p>
+            <ul id="threats-list" class="dynamic-list"></ul>
+            <button class="add-btn" data-type="threats">Add Threat</button>
+            <div id="review" class="review hidden">
+                <h2>Review Your SWOT Analysis</h2>
+                <div class="review-item">
+                    <h3>Problem Title</h3>
+                    <p id="review-title"></p>
+                </div>
+                <div class="review-item">
+                    <h3>Problem Description</h3>
+                    <p id="review-description"></p>
+                </div>
+                <div class="review-item">
+                    <h3>Organization Type</h3>
+                    <p id="review-type"></p>
+                </div>
+                <div class="review-item">
+                    <h3>Desired Outcome</h3>
+                    <p id="review-outcome"></p>
+                </div>
+                <div class="review-item">
+                    <h3>Strengths</h3>
+                    <ul id="review-strengths"></ul>
+                </div>
+                <div class="review-item">
+                    <h3>Weaknesses</h3>
+                    <ul id="review-weaknesses"></ul>
+                </div>
+                <div class="review-item">
+                    <h3>Opportunities</h3>
+                    <ul id="review-opportunities"></ul>
+                </div>
+                <div class="review-item">
+                    <h3>Threats</h3>
+                    <ul id="review-threats"></ul>
+                </div>
+                <button id="generate-report">Generate My SWOT Report →</button>
+            </div>
+        </div>
+
+        <div class="navigation">
+            <button id="back-btn" disabled>Back</button>
+            <button id="next-btn">Next</button>
+        </div>
+    </div>
+    <script src="js/input-script.js"></script>
+</body>
+</html>
